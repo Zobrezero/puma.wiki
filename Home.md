@@ -24,7 +24,7 @@ Crear sistema web que facilite el control de ventas de productos. Ofrezca ademá
       
 **Administrador:**
 * Actualizar el stock con cada venta hecha con el SFE
-* Exportar e importar l    • s productos compatibilizando con SFE
+* Exportar e importar los productos compatibilizando con SFE
 * Actualizar el contenido de las páginas informativas
 * ABM de productos, usuarios, publicaciones, carritos de compras y reparaciones
 * Análisis de ventas históricas con gráficos, tops de productos, margenes de ganancia
